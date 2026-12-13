@@ -1,0 +1,50 @@
+.notion-columns {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin: 1rem 0;
+}
+
+.notion-column {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+details.notion-toggle {
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  border-radius: var(--radius);
+  padding: 0.5rem 0.9rem;
+  margin: 0.8rem 0;
+}
+
+details.notion-toggle > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.notion-table-wrap {
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+figure.notion-figure {
+  margin: 1rem 0;
+}
+
+figure.notion-figure figcaption {
+  font-size: 0.9em;
+  color: var(--secondary);
+  margin-top: 0.35rem;
+}
+
+.notion-bg-yellow { background: rgba(251, 211, 141, 0.3); padding: 0.05em 0.25em; border-radius: 3px; }
+.notion-bg-green  { background: rgba(154, 230, 180, 0.28); padding: 0.05em 0.25em; border-radius: 3px; }
+.notion-bg-blue   { background: rgba(144, 205, 244, 0.28); padding: 0.05em 0.25em; border-radius: 3px; }
+.notion-bg-gray   { background: rgba(160, 174, 192, 0.22); padding: 0.05em 0.25em; border-radius: 3px; }
+.notion-bg-brown  { background: rgba(183, 148, 121, 0.28); padding: 0.05em 0.25em; border-radius: 3px; }
+.notion-bg-red    { background: rgba(254, 178, 178, 0.28); padding: 0.05em 0.25em; border-radius: 3px; }
+.notion-bg-orange { background: rgba(251, 182, 136, 0.28); padding: 0.05em 0.25em; border-radius: 3px; }
+.notion-bg-purple { background: rgba(214, 188, 250, 0.28); padding: 0.05em 0.25em; border-radius: 3px; }
+.notion-bg-pink   { background: rgba(251, 182, 206, 0.28); padding: 0.05em 0.25em; border-radius: 3px; }
